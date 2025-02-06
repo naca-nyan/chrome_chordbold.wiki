@@ -1,8 +1,13 @@
+### ChordWiki Bold って？
+[@awawainu](https://x.com/awawainu/) が公開してる Chrome 拡張で、 ChordWiki を見やすくするやつです。
+
+![image](https://github.com/user-attachments/assets/353652c3-2963-4180-b626-df5957f2ede7)
+
+公式の Chrome 拡張が審査されるまで時間がかかるので、最新の開発版を使いたい方は以下の手順を参照してください。
+
 ### 開発版の使いかた
 
-#### 1. zip をダウンロードして適当な場所に解凍しておきます
-
-![image](https://github.com/user-attachments/assets/3fd7c88c-4818-498f-8a98-4f15c39f5bb1)
+#### 1. [zip](https://github.com/naca-nyan/chrome_chordbold/archive/refs/heads/main.zip) をダウンロードして適当な場所に解凍しておきます
 
 #### 2. Chrome 拡張機能のページ (chrome://extensions/) を開いて右上のデベロッパーモードをオンにします
 
