@@ -3,7 +3,7 @@
 
 ![image](https://github.com/user-attachments/assets/353652c3-2963-4180-b626-df5957f2ede7)
 
-公式の Chrome 拡張が審査されるまで時間がかかるので、最新の開発版を使いたい方は以下の手順を参照してください。
+[公式の Chrome 拡張](https://chromewebstore.google.com/detail/chordwiki-bold/jediokeakjffilhbalfckcncgoojmioe)が審査されるまで時間がかかるので、最新の開発版を使いたい方は以下の手順を参照してください。
 
 ### 開発版の使いかた
 
